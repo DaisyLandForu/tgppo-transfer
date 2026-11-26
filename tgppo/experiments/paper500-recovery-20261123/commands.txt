@@ -1,0 +1,2 @@
+# 申请8CPU / 64GiB / 0GPU。只恢复失败的shard1。
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-recovery-20261123/custom_resume.sh run --shard 1 --workers 8 --resume

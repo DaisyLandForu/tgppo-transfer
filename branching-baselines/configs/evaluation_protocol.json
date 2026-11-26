@@ -1,0 +1,41 @@
+{
+  "schema": "branching-baselines-eval-v1",
+  "status": "preflight-target-not-yet-frozen",
+  "source_protocol": "research/tgppo/experiments/paper-trainmode-20261108/configs/protocol.json",
+  "dataset": {
+    "root": "research/tgppo/datasets",
+    "train_instances": 25,
+    "test_instances": 66,
+    "cutoffs": "research/tgppo/datasets/cutoffs.json",
+    "test_instances_used_for_selection": false
+  },
+  "solver": {
+    "name": "SCIP",
+    "version": "6.0.1",
+    "pyscipopt_binding": "custom PySCIPOpt 1.4.9 with TGPPO feature getters",
+    "solver_seeds": [0, 1, 2, 3, 4],
+    "time_limit_seconds": 3600,
+    "node_limit": -1,
+    "primal_heuristics": false,
+    "known_optimal_cutoff": true,
+    "root_policy": "must be resolved and frozen before evaluation"
+  },
+  "methods": ["relpscost", "TGPPO-500", "T-BranT", "TreeGate", "Mamba-branching"],
+  "comparison_requirements": {
+    "same_instance_seed_pairs": true,
+    "same_scip_build_and_parameters": true,
+    "same_cutoff_and_time_limit": true,
+    "record_branch_calls_and_policy_latency": true,
+    "no_test_checkpoint_selection": true,
+    "no_cross_environment_result_splicing": true
+  },
+  "unresolved_before_full_evaluation": [
+    "T-BranT and TreeGate checkpoints and target-split training trajectories are absent; Mamba-compatible candidate trajectories cover 19 of 25 target train instances, with six missing",
+    "Mamba's frozen checkpoint was trained on 19 instances; retrain/transfer policy must be decided for parity with target 25-instance training",
+    "T-BranT graph-history HDF5 demonstrations are absent; candidate/state/action trajectories alone do not contain its B&B graph history",
+    "TGPPO uses its actor at the root while the upstream T-BranT, TreeGate, and main Mamba evaluation paths use RELPSCOST at the root; choose whether to preserve paper-native root behavior or harmonize it across all methods",
+    "Mamba was trained with SCIP 8.0.4; compare its input feature values against the SCIP 6.0.1 target getter on paired root and non-root states, since matching tensor widths do not prove semantic equivalence",
+    "Mamba CUDA fused-kernel inference has not yet been exercised with the private SCIP 6.0.1 binding on an allocated V100/A100",
+    "retraining or model-transfer policy for every learned baseline"
+  ]
+}

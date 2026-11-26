@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "observed": {
+    "values": [
+      {
+        "probability_action_sha256": "7ee99f69eeab05d0a592c64046563662353dd35eef6e5f7d386012cd36f85380",
+        "parameters": 4738895
+      },
+      {
+        "probability_action_sha256": "e87e126e876658ebca8054f29e3a94d6ff62074269dba78f309466d12acc4bf6",
+        "parameters": 24493
+      },
+      {
+        "probability_action_sha256": "4f26601bc5f3560421a95578535c9dc8d512349151e03680a637b7a9521c8367",
+        "parameters": 24493
+      }
+    ],
+    "scip_version": 6.01,
+    "threads": 1,
+    "cuda_initialized": false
+  },
+  "probabilities_actions_bitwise_equal": true,
+  "solver_optimizations": 0,
+  "training_steps": 0
+}

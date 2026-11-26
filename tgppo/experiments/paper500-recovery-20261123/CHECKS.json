@@ -1,0 +1,12 @@
+{
+  "memory_and_oom_counters": true,
+  "normal_exit_recorded": true,
+  "failed_exit_recorded": true,
+  "signal_exit_recorded": true,
+  "passed": true,
+  "original_evaluation_source_changed": false,
+  "new_solver_optimizations": 0,
+  "new_training_steps": 0,
+  "python_shell_syntax_passed": true,
+  "supervisor_forwards_SIGTERM_and_records_it": true
+}

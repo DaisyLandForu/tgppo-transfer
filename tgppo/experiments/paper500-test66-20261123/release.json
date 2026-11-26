@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "scope": "Fixed500 seed11, full66 x solver0..4, 3 models + fresh relpscost; manual CPU Custom only",
+  "files": {
+    "ACTOR_CPU_CHECK.json": "5bbafe050867261b4f48a2415df16ef662dfd4a9d2a95622847b432003d0be0a",
+    "CHECKS.json": "0729e10b8928bfe4276c4657aab5c04591aa4fadf5c4fa73b447c63b3b641a40",
+    "README.md": "53d1021bbe8cd592b6ba169da27d923893eb5f04e73aefbdbbe863661059f5ec",
+    "RUNTIME_ESTIMATE.json": "58940f0b29f61bbca677940a02965fbe5fb5755b2df1e413ee27552c5eb10f25",
+    "analyze.py": "c1a7f3fd09aea04965871e5318b856fcc437b489b450d35c8cf1090d61008df4",
+    "commands.txt": "78b52bd6ed671ec26fb0084c398c41a930b8ed6c2e14080ebc26516e74ef7329",
+    "common.py": "b341f472ae4c4cadfccd2b1b74f7264eb33b9f2316b6e88fb764cd29bc6b55e3",
+    "custom_job.sh": "5a8757c08abbadcdc45d055acef420e766b5fce71ec6c1639bcb153fde3fe6d0",
+    "custom_jobs.json": "bb18d1ae92e9304a4055edfa51e1a1f98d900bb30248e445a0d1d4bd557ad866",
+    "plan.json": "d04ee68c9f5accad303cbf6552e6cd6ba744ef530c058cea90cd1d48dc716644",
+    "prepare.py": "efbb2994d33a4ed7c5596e5b5705083a1dcc2da6abb388dfce395b01952c85a4",
+    "probe.py": "22f8a2e2b3df1fcc8986c04fbd7165777902262d35cf4cd1388676b8d8d31382",
+    "runner.py": "ed9d3847645ccdd3d6211caa7881085a18fbc2c1efc65f2e62608ca804001e70",
+    "task_manifest.csv": "3e02aada31c4ce1758e1557f67e74a2008d869af722bd8beefb292a8b7652970",
+    "tests/test_evaluation.py": "240293fb6b30a4150b18e2bc0e25dc941a5aa3992e021a57690a8a3798199e0c"
+  }
+}

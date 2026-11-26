@@ -1,0 +1,9 @@
+# 每行单独提交一个CPU Custom。默认每作业4CPU / 32GiB / 0GPU。
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 0 --resume
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 1 --resume
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 2 --resume
+
+# 相同命令可用于中断续跑；8CPU/64GiB时每条追加 --workers 8。
+# 查看进度与汇总（不会启动求解）
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh status
+bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh summarize

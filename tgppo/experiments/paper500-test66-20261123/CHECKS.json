@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "observed_beijing": "2026-11-23T13:46:02.726514+08:00",
+  "synthetic_tests": 12,
+  "synthetic_test_command": "python -m unittest discover -s research/tgppo/experiments/paper500-test66-20261123/tests -v",
+  "synthetic_tests_scope": [
+    "full1320/3shards/solver0-4",
+    "paired action streams",
+    "wrong seed rejection",
+    "same-cohort recovery",
+    "cross-environment partial panel isolation",
+    "independent solver panel recovery",
+    "first-valid no outcome selection",
+    "watchdog not legal timeout",
+    "large instance resource isolation",
+    "seed11 increment attribution",
+    "instance statistical unit",
+    "complete-only full summarizer"
+  ],
+  "actual_actor_cpu_check": {
+    "passed": true,
+    "observed": {
+      "values": [
+        {
+          "probability_action_sha256": "7ee99f69eeab05d0a592c64046563662353dd35eef6e5f7d386012cd36f85380",
+          "parameters": 4738895
+        },
+        {
+          "probability_action_sha256": "e87e126e876658ebca8054f29e3a94d6ff62074269dba78f309466d12acc4bf6",
+          "parameters": 24493
+        },
+        {
+          "probability_action_sha256": "4f26601bc5f3560421a95578535c9dc8d512349151e03680a637b7a9521c8367",
+          "parameters": 24493
+        }
+      ],
+      "scip_version": 6.01,
+      "threads": 1,
+      "cuda_initialized": false
+    },
+    "probabilities_actions_bitwise_equal": true,
+    "solver_optimizations": 0,
+    "training_steps": 0
+  },
+  "original_training_and_baseline_unchanged": true,
+  "source_exports_and_full_checkpoint_equal": true,
+  "python_shell_syntax_passed": true,
+  "new_solver_optimizations": 0,
+  "new_real_training_updates": 0,
+  "local_cuda_initialized": false,
+  "optional_8worker_cluster_execution_locally_verified": false,
+  "optional_8worker_note": "Scheduling/resource policy checked; this local environment has four CPUs, target8core preflight runs in Custom"
+}

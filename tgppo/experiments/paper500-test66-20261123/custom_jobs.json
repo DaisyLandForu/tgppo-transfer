@@ -1,0 +1,68 @@
+{
+  "submission": "manual; one entry per Custom job",
+  "jobs": [
+    {
+      "name": "tgppo500-s11-test66-shard0",
+      "cpu_cores": 4,
+      "memory_gib": 32,
+      "gpus": 0,
+      "command": "bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 0 --resume",
+      "instance_count": 22,
+      "solver_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "task_count": 440,
+      "platform_wall_limit_recommendation_hours": 168,
+      "script_total_wall_limit_seconds": null
+    },
+    {
+      "name": "tgppo500-s11-test66-shard1",
+      "cpu_cores": 4,
+      "memory_gib": 32,
+      "gpus": 0,
+      "command": "bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 1 --resume",
+      "instance_count": 22,
+      "solver_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "task_count": 440,
+      "platform_wall_limit_recommendation_hours": 168,
+      "script_total_wall_limit_seconds": null
+    },
+    {
+      "name": "tgppo500-s11-test66-shard2",
+      "cpu_cores": 4,
+      "memory_gib": 32,
+      "gpus": 0,
+      "command": "bash /home/duweiyue25/tgppo-transfer/research/tgppo/experiments/paper500-test66-20261123/custom_job.sh run --shard 2 --resume",
+      "instance_count": 22,
+      "solver_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "task_count": 440,
+      "platform_wall_limit_recommendation_hours": 168,
+      "script_total_wall_limit_seconds": null
+    }
+  ],
+  "optional_fast_resources": {
+    "cpu_cores": 8,
+    "memory_gib": 64,
+    "gpus": 0,
+    "append_arguments": "--workers 8"
+  },
+  "cpu_model_restriction": null,
+  "shared_storage": "/home/duweiyue25/tgppo-transfer",
+  "environment": "Reuse the successful TGPPO CPU image/environment; existing tgppo Conda and custom SCIP binding"
+}

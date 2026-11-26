@@ -1,0 +1,60 @@
+{
+  "basis": "Actual fixed200/solver0 worker wall times projected to 5 solver seeds; B0-s22 proxy for B0-s11; scheduling estimate only",
+  "excludes": "queue time and extra setup; policies, seeds and CPUs will change runtime",
+  "modes": [
+    {
+      "workers": 4,
+      "ram_gib": 32,
+      "shards": [
+        {
+          "shard": 0,
+          "tasks": 440,
+          "historical_profile_hours": 52.768163814418465,
+          "all_tasks_search_limit_hours": 110,
+          "all_tasks_watchdog_window_hours": 128.33333333333334
+        },
+        {
+          "shard": 1,
+          "tasks": 440,
+          "historical_profile_hours": 59.70172015330564,
+          "all_tasks_search_limit_hours": 110,
+          "all_tasks_watchdog_window_hours": 128.33333333333334
+        },
+        {
+          "shard": 2,
+          "tasks": 440,
+          "historical_profile_hours": 55.875876281412076,
+          "all_tasks_search_limit_hours": 125,
+          "all_tasks_watchdog_window_hours": 145.83333333333334
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "ram_gib": 64,
+      "shards": [
+        {
+          "shard": 0,
+          "tasks": 440,
+          "historical_profile_hours": 26.583134308536035,
+          "all_tasks_search_limit_hours": 55,
+          "all_tasks_watchdog_window_hours": 64.16666666666667
+        },
+        {
+          "shard": 1,
+          "tasks": 440,
+          "historical_profile_hours": 29.94986731137437,
+          "all_tasks_search_limit_hours": 55,
+          "all_tasks_watchdog_window_hours": 64.16666666666667
+        },
+        {
+          "shard": 2,
+          "tasks": 440,
+          "historical_profile_hours": 30.67810783921015,
+          "all_tasks_search_limit_hours": 73,
+          "all_tasks_watchdog_window_hours": 85.16666666666667
+        }
+      ]
+    }
+  ]
+}

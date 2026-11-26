@@ -1,0 +1,14 @@
+{
+  "workspace_root": "/home/duweiyue25/tgppo-transfer",
+  "tbrant_treegate_source": "research/tgppo/setup/TBranT",
+  "mamba_source": "research/mamba-branching",
+  "mamba_selected_checkpoint": "research/mamba-branching/runs/milp-s-seed0-20261027/training/il/epochs/epoch-0050-200ea864153b409e983bf211ed29559f.pt",
+  "mamba_selection_record": "research/mamba-branching/runs/milp-s-seed0-20261027/training/selected.json",
+  "target_dataset": "research/tgppo/datasets",
+  "target_protocol": "research/tgppo/experiments/paper-trainmode-20261108/configs/protocol.json",
+  "target_evaluation_package": "research/tgppo/experiments/paper500-test66-20261123",
+  "target_solver": "research/tgppo/solver",
+  "python38_custom_binding": "research/tgppo/experiments/stage4/metrics_binding/src/pyscipopt",
+  "env_tgppo": "/home/duweiyue25/conda/envs/tgppo",
+  "env_mamba": "/home/duweiyue25/conda/envs/mamba-branching"
+}
