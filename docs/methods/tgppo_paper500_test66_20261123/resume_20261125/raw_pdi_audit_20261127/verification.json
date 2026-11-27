@@ -1,0 +1,8 @@
+{
+  "raw_rows_sha256": "0a22e0f0fad2874383f461fa5da6970f0cc864cd187441cad9d357b0e74028a5",
+  "task_manifest_sha256": "3e02aada31c4ce1758e1557f67e74a2008d869af722bd8beefb292a8b7652970",
+  "original_jsons": 1320,
+  "original_json_bytes": 364917103,
+  "raw_proof_flags_differing_from_index": 0,
+  "fixed500_raw_pdi_sha256": "334574f25d02d02659923e833a796dd1aff250bf3da0f6cea13a10dcc658a645"
+}
